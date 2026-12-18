@@ -3,7 +3,7 @@
 在一個視窗裡使用 Claude、ChatGPT、Gemini 的 AI 助手。Windows 10／11 免費使用。
 
 <p align="center"><a href="https://github.com/aixai-studio/plai-releases/releases/latest/download/plAI-setup.exe"><img src="assets/download.svg" alt="⬇ 下載 plAI" width="320"></a></p>
-<p align="center">v0.12.1・約 34 MB・Windows 64 位元</p>
+<p align="center">v0.13.0・約 34 MB・Windows 64 位元</p>
 
 ## 怎麼安裝
 
